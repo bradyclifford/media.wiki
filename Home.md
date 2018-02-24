@@ -2,14 +2,14 @@
 
 # Video Editing
 ## Media Clean-up
-Trim video without transcoding:
-https://github.com/mifi/lossless-cut
+Trim video without transcoding
+* [Lossless Cut](https://github.com/mifi/lossless-cut)
 
 ## Media Editors
-* https://www.blackmagicdesign.com/products/davinciresolve/
+* [Davinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/)
 
 ## Video Muxers
-* [tsMuxeR]https://www.videohelp.com/software/tsMuxeR)
+* [tsMuxeR](https://www.videohelp.com/software/tsMuxeR)
 
 # Optical Media
 
