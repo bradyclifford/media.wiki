@@ -13,6 +13,9 @@ Trim video without transcoding
 * [Davinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/)
 
 ## Video Conversions
+* https://handbrake.fr/
+* https://vidcoder.net/
+
 ### ffmpeg
 #### Car Video Conversion
 ```
