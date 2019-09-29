@@ -18,6 +18,7 @@ Trim video without transcoding
 ```
 ffmpeg -i input.m4v -vf scale=720:-1 -vcodec mpeg4 -acodec aac -b:v 4M -maxrate 4M -bufsize 1M -b:a 128k -pass 2 output.mp4
 ```
+/bradyclifford/media/blob/master/convert/car.bat
 
 ## Video Muxers
 * [tsMuxeR](https://www.videohelp.com/software/tsMuxeR)
